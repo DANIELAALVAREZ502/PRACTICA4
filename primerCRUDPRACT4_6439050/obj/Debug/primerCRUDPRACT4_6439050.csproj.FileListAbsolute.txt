@@ -1,0 +1,11 @@
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\bin\Debug\primerCRUDPRACT4_6439050.exe.config
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\bin\Debug\primerCRUDPRACT4_6439050.exe
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\bin\Debug\primerCRUDPRACT4_6439050.pdb
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.csproj.AssemblyReference.cache
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.Form1.resources
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.Form2.resources
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.Properties.Resources.resources
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.csproj.GenerateResource.cache
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.csproj.CoreCompileInputs.cache
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.exe
+C:\Users\aadan\OneDrive\Desktop\PRACTICA4\primerCRUDPRACT4_6439050\obj\Debug\primerCRUDPRACT4_6439050.pdb

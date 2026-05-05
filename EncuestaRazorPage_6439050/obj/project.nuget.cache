@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "POAobR5VpwA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aadan\\OneDrive\\Desktop\\PRACTICA4\\EncuestaRazorPage_6439050\\EncuestaRazorPage_6439050.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aadan\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}
